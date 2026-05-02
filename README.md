@@ -1,15 +1,16 @@
 # Returns Copilot
 
-A Flutter MVP prototype for a post-purchase returns assistant.
+A Flutter MVP slice of a post-purchase returns assistant focused on real spec behaviors instead of a static mockup.
 
 ## What it includes
-- Mobile-first dashboard with Action needed, Active orders, and Completed sections
-- Gmail connection and manual upload entry points
-- Order cards with confidence states: Fully tracked, Partially tracked, Needs review
-- Conservative return deadline messaging with source attribution and estimated-date labeling
-- Manual return/refund state tracking
-- Reminder cadence display and notification opt-in after visible value
-- Privacy controls for linked sources, disconnect, and imported data deletion
+- Gmail import flow that ingests sample inbox messages into source-backed order cards
+- Manual receipt/email upload dialog that parses pasted receipt text into active orders or needs-review drafts
+- Confidence gating and visible evidence snippets for fully tracked, partially tracked, and needs-review orders
+- Dedup logic that merges duplicate shipping/order inputs using merchant, purchase date, and total
+- Conservative deadline estimation with source attribution, estimated vs delivery-based labeling, and user correction
+- Reminder cadence logic with short-window compression, held reminders for low-confidence drafts, and dismiss/snooze behavior
+- Full manual tracking workflow for considering return, return planned, dropped off / sent, refund pending, and completed
+- Privacy controls for linked source visibility, Gmail disconnect, and imported data deletion
 
 ## Run locally
 ```bash
